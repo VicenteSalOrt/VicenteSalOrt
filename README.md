@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Vicente Salazar</h1>
-  <h3>From Stellar Physics to Ocean Resilience — Probabilistic Climate Modeling & Quantitative Data Science</h3>
+  <h3>From Stellar Physics to Ocean Resilience Probabilistic Climate Modeling & Quantitative Data Science</h3>
   <p>
     <i>Applying astrophysical time-series rigor, Bayesian inference, and satellite remote sensing to safeguard marine ecosystems and build scalable ClimateTech.</i>
   </p>
